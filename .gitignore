@@ -1,0 +1,13 @@
+build/
+build_*/
+*.o
+*.a
+*.elf
+*.rpx
+*.rpl
+*.wuhb
+*.gsh
+*.pack
+*.blayout
+*.bautoplay
+.DS_Store

@@ -80,3 +80,9 @@ Note: `src/ui/font_embedded.cpp` and `src/scene/manager_factory.cpp` are intenti
 ## Legal Notice
 
 This repository contains engine code and third-party open-source headers (`AMD FidelityFX CAS` under MIT license, CafeGLSL headers under their included license). No copyrighted game assets, compiled Nintendo SDK binaries, or Wii U title keys are included.
+
+## License
+
+Released under the **MIT License** — see [LICENSE](LICENSE).
+
+This software is provided **"AS IS"**, without warranty of any kind, express or implied. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability arising from its use.

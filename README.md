@@ -77,6 +77,16 @@ Note: `src/ui/font_embedded.cpp` and `src/scene/manager_factory.cpp` are intenti
 - **Cache Coherency**: CPU and Latte GPU/DSP are not hardware-coherent; buffers handed to GX2 or AX require explicit `DCFlushRange` / `DCInvalidateRange`.
 - **Memory**: MEM1 (32 MB fast eDRAM, render targets/depth buffers) and MEM2 (1 GB available to applications). `nn::swkbd` work buffers are allocated transiently to keep MEM2 free during gameplay.
 
+## Parhelio Links & Support
+
+- **Website:** [parhelio.ru](https://parhelio.ru) (RU/CIS) · [global.parhelio.ru](https://global.parhelio.ru) (Global)
+- **Documentation:** [Wii U Porting Methodologies (RU)](https://parhelio.ru/docs/wiiu/porting-methodologies/) · [EN](https://parhelio.ru/docs/en/wiiu/porting-methodologies/) · [Buckshot Roulette Case Study (RU)](https://parhelio.ru/docs/games/buckshot-roulette/) · [EN](https://parhelio.ru/docs/en/games/buckshot-roulette/)
+- **Parhelio Launcher:** [parhelio.ru/#launcher](https://parhelio.ru/#launcher)
+- **Support / Donate:** [Boosty](https://boosty.to/parhelios/donate) · [ЮMoney](https://yoomoney.ru/to/4100119696403242)
+- **Contact:** [help@parhelio.ru](mailto:help@parhelio.ru)
+
+Independent project, not affiliated with Nintendo or original rights holders.
+
 ## Legal Notice
 
 This repository contains engine code and third-party open-source headers (`AMD FidelityFX CAS` under MIT license, CafeGLSL headers under their included license). No copyrighted game assets, compiled Nintendo SDK binaries, or Wii U title keys are included.

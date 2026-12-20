@@ -3,7 +3,7 @@
 Native C++20 runtime engine for Nintendo Wii U (IBM Espresso PowerPC 750CXe, AMD Latte GX2, Cafe OS / devkitPro WUT) designed to execute transpiled Godot 4 scenes and GDScript coroutines without a Godot runtime binary.
 
 - Offline transpiler and asset/shader toolchain: [`gd2cpp-wiiu`](https://github.com/Nikita56792/gd2cpp-wiiu)
-- Example game integration layer (Buckshot Roulette Wii U): [`buckshot-roulette-wiiu`](https://github.com/Nikita56792/buckshot-roulette-wiiu)
+- Example game integration layer (Buckshot Roulette Wii U): [`buckshot-roulette-wiiu`](https://github.com/Nikita56792/buckshot-roulette-wiiu) ([Gameplay Video](https://www.youtube.com/watch?v=1WbnEluv--U))
 
 ## Subsystems
 
@@ -80,6 +80,7 @@ Note: `src/ui/font_embedded.cpp` and `src/scene/manager_factory.cpp` are intenti
 ## Parhelio Links & Support
 
 - **Website:** [parhelio.ru](https://parhelio.ru) (RU/CIS) · [global.parhelio.ru](https://global.parhelio.ru) (Global)
+- **Showcase Gameplay:** [Buckshot Roulette Wii U port (YouTube)](https://www.youtube.com/watch?v=1WbnEluv--U)
 - **Documentation:** [Wii U Porting Methodologies (RU)](https://parhelio.ru/docs/wiiu/porting-methodologies/) · [EN](https://parhelio.ru/docs/en/wiiu/porting-methodologies/) · [Buckshot Roulette Case Study (RU)](https://parhelio.ru/docs/games/buckshot-roulette/) · [EN](https://parhelio.ru/docs/en/games/buckshot-roulette/)
 - **Parhelio Launcher:** [parhelio.ru/#launcher](https://parhelio.ru/#launcher)
 - **Support / Donate:** [Boosty](https://boosty.to/parhelios/donate) · [ЮMoney](https://yoomoney.ru/to/4100119696403242)
